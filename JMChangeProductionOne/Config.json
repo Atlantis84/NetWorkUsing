@@ -1,0 +1,49 @@
+{
+	"Use_Sign": {
+		"Up_Board": "1",
+		"Divide_Board": "1",
+		"Insert_Machine": "0",
+		"Front_CCD": "0",
+		"Wave_Soldering": "1",
+		"Back_AOI": "0",
+		"Glue_Machine": "1"
+	},
+	"Up_Board_Info": {
+		"Ip_Address": "10.56.21.150",
+		"Port_Number": "8080"
+	},
+	"Divide_Board_Info": {
+		"Ip_Address": "10.56.21.160",
+		"Port_Number": "8080"
+	},
+	"Insert_Machine_Info": [
+		{
+			"Ip_Address": "",
+			"Port_Number": ""
+		},
+		{
+			"Ip_Address": "",
+			"Port_Number": ""
+		},
+		{
+			"Ip_Address": "",
+			"Port_Number": ""
+		}
+	],
+	"Front_CCD_Info":{
+		"Ip_Address": "",
+		"Port_Number": ""
+	}
+	"Wave_Soldering_Info":{
+		"Ip_Address": "10.56.21.180",
+		"Port_Number": "8008"
+	}
+	"Back_AOI_Info":{
+		"Ip_Address": "",
+		"Port_Number": ""
+	}
+	"Glue_Machine_Info":{
+		"Ip_Address": "10.56.21.190",
+		"Port_Number": "5009"
+	}
+}

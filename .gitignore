@@ -1,41 +1,18 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+#ignore
+/Debug
+/DemoNetImp_MC/Debug
+/DemoNetImp_MC/Release
+/DemoNetImp_MC/x64
+/DemoNetImpC++/Debug
+/DemoNetImpC++/Release
+/DemoTest/x64
+/DemoTest/Release
+/JMBasedOnAceAndCurl/x64
+/JMChangeProductionOne/x64
+/LamdaLearn/x64
+/MulticastBasedOnACE/x64
+/Release
+/SZZHQDNetC++
+/TcpBasedOnACE/x64
+/UDPBasedOnACE/x64
+/x64
